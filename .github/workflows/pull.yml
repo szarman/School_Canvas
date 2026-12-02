@@ -1,0 +1,85 @@
+# Hourly Canvas pull, run by GitHub instead of a PC.
+#
+# Needs two repository secrets (Settings -> Secrets and variables -> Actions):
+#   CANVAS_TOKEN   the observer access token
+#   COURSE_LABELS  the full contents of the local course_labels.json
+#
+# THIS REPO IS PUBLIC, AND SO ARE ITS ACTIONS LOGS. scrape.py prints raw
+# district course names (teacher surnames) and the student ID, so its output
+# goes to a file that is never printed. Only a short, filtered summary
+# reaches the log.
+
+name: Canvas pull
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: canvas-pull
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CANVAS_BASE_URL: https://sdhc.instructure.com
+      CANVAS_TOKEN: ${{ secrets.CANVAS_TOKEN }}
+      CANVAS_TOKEN_EXPIRES: "2027-03-02"
+      EXCLUDE_COURSES: info page,homeroom,hr:,athletics,media cent,incoming
+      GRADED_HISTORY_DAYS: "45"
+      INCLUDE_LINKS: "1"
+      SYNC_URL: https://homework-board-sync.szarman21.workers.dev
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: python -m pip install --quiet "requests>=2.32"
+
+      - name: Write course labels
+        env:
+          COURSE_LABELS: ${{ secrets.COURSE_LABELS }}
+        run: |
+          if [ -z "$CANVAS_TOKEN" ] || [ -z "$COURSE_LABELS" ]; then
+            echo "::error::CANVAS_TOKEN or COURSE_LABELS secret is not set"; exit 1
+          fi
+          printf '%s' "$COURSE_LABELS" > course_labels.json
+          python -c "import json; json.load(open('course_labels.json'))"
+
+      - name: Pull from Canvas
+        run: |
+          if python scrape.py > run.log 2>&1; then
+            grep -E '^Wrote |NOTE:|WARNING: the Canvas token' run.log | sed 's#^Wrote .*docs/#Wrote docs/#'
+          else
+            echo "::error::scrape.py failed. Filtered tail of its output:"
+            grep -vE "^    |->|reading student|'" run.log | tail -n 6
+            exit 1
+          fi
+
+      # Never publish a course name that is not one of the clean labels:
+      # an unmapped name still carries the teacher surname.
+      - name: Check published names
+        run: |
+          python - <<'EOF'
+          import json, sys
+          labels = {v for k, v in json.load(open("course_labels.json")).items() if not k.startswith("_")}
+          names = {c["name"] for c in json.load(open("docs/data.json", encoding="utf-8"))["courses"]}
+          bad = names - labels
+          if bad:
+              print(f"::error::{len(bad)} course(s) have no label; add them to the COURSE_LABELS secret. Not publishing.")
+              sys.exit(1)
+          print(f"{len(names)} course names all mapped")
+          EOF
+
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python publish.py || { git pull --rebase --quiet && git push --quiet && echo "Pushed after rebase."; }
