@@ -13,6 +13,11 @@ name: Canvas pull
 
 on:
   workflow_dispatch:
+  schedule:
+    # Every hour at :05 (UTC; GitHub may start it some minutes late).
+    # GitHub pauses schedules after 60 days with no repo activity; the
+    # hourly data commits keep it active.
+    - cron: "5 * * * *"
 
 permissions:
   contents: write
