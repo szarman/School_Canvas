@@ -287,6 +287,9 @@ def fetch_assignments(client, course, student_id, now, periods):
             "submitted_at": submission.get("submitted_at"),
             "graded_at": submission.get("graded_at"),
             "late": bool(submission.get("late")),
+            # Conduct grades and the like: shown in Canvas but marked "do not
+            # count toward the final grade", so the board's totals skip them.
+            "counted": not item.get("omit_from_final_grade"),
             # Paper and in-person work can never be "submitted" in Canvas,
             # so the board offers a manual toggle for these instead.
             "offline": bool(
