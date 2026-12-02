@@ -655,17 +655,22 @@ function courseStats(courseId, periodId = null) {
   const items = state.data.assignments.filter(
     (a) => a.course_id === courseId && (!periodId || a.period_id === periodId)
   );
-  const scored = items.filter((a) => a.status === "graded" && a.score !== null);
+  // Canvas "do not count toward final grade" items (conduct) stay visible
+  // but never enter the totals. Older data has no flag: treat as counted.
+  const counts = (a) => a.counted !== false;
+  const graded = items.filter((a) => a.status === "graded" && a.score !== null);
+  const scored = graded.filter(counts);
+  const uncounted = graded.filter((a) => !counts(a));
 
   const earned = scored.reduce((sum, a) => sum + a.score, 0);
   const possible = scored.reduce((sum, a) => sum + (a.points_possible || 0), 0);
 
   const pending = items.filter((a) => !["graded", "excused"].includes(a.status));
-  const outstanding = pending.reduce((sum, a) => sum + (a.points_possible || 0), 0);
+  const outstanding = pending.filter(counts).reduce((sum, a) => sum + (a.points_possible || 0), 0);
   const atRisk = items.filter((a) => a.status === "missing");
 
   return {
-    items, scored, pending, atRisk,
+    items, scored, uncounted, pending, atRisk,
     earned, possible, outstanding,
     pct: possible > 0 ? (earned / possible) * 100 : null,
     riskPoints: atRisk.reduce((sum, a) => sum + (a.points_possible || 0), 0),
@@ -687,15 +692,23 @@ const round2 = (n) => Math.round(n * 100) / 100;
 /* Graded work, always visible -- this is the part worth seeing at a glance,
  * with a total row so the class adds up on screen. */
 function gradedTable(stats) {
-  if (!stats.scored.length) return null;
+  if (!stats.scored.length && !stats.uncounted.length) return null;
 
-  const rows = [...stats.scored]
+  const rows = [...stats.scored, ...stats.uncounted]
     .sort((a, b) => String(b.graded_at || b.due_at || "").localeCompare(String(a.graded_at || a.due_at || "")))
     .map((a) => {
+      const scoreText = a.points_possible ? `${round2(a.score)} / ${a.points_possible}` : String(round2(a.score));
+      if (a.counted === false) {
+        return el("tr", { title: "Canvas does not count this toward the grade" }, [
+          el("td", { class: "pending", text: a.title }),
+          el("td", { class: "pending", text: scoreText }),
+          el("td", { class: "pending", text: "not counted" }),
+        ]);
+      }
       const pct = a.points_possible ? Math.round((a.score / a.points_possible) * 100) : null;
       return el("tr", {}, [
         el("td", { text: a.title }),
-        el("td", { text: a.points_possible ? `${round2(a.score)} / ${a.points_possible}` : String(round2(a.score)) }),
+        el("td", { text: scoreText }),
         el("td", { class: `pct${pct !== null && pct < 70 ? " low" : ""}`, text: pct === null ? "—" : `${pct}%` }),
       ]);
     });
