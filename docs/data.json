@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:00:01.529692Z",
+  "generated_at": "2026-12-04T09:35:41.059545Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -79,7 +79,7 @@
     {
       "id": "1412828",
       "name": "IAPS",
-      "score": 86.75,
+      "score": 86.57,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -87,7 +87,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 89.29,
+          "score": 88.81,
           "grade": "B"
         },
         "Q3-2627": {
@@ -5992,13 +5992,13 @@
       "course_id": "1412828",
       "title": "#63 Waves Act 1 It's a Noisy World",
       "due_at": "2026-12-03T15:00:00Z",
-      "status": "missing",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 20.0,
-      "score": null,
-      "grade": null,
+      "score": 14.0,
+      "grade": "14",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-03T19:40:26Z",
       "late": false,
       "counted": true,
       "offline": true,
@@ -6009,7 +6009,7 @@
       "course_id": "1413943",
       "title": "Unit 10 Data Test",
       "due_at": "2026-12-04T04:59:59Z",
-      "status": "upcoming",
+      "status": "missing",
       "period_id": "Q2-2627",
       "points_possible": 75.0,
       "score": null,
@@ -6058,7 +6058,7 @@
     {
       "id": "1412828-22786831",
       "course_id": "1412828",
-      "title": "# 51 Egg Drop Information",
+      "title": "# 51 Egg Drop Info with RUBRIC",
       "due_at": "2026-12-04T15:00:00Z",
       "status": "upcoming",
       "period_id": "Q2-2627",
@@ -6258,6 +6258,40 @@
       "counted": true,
       "offline": false,
       "url": "https://sdhc.instructure.com/courses/1413943/assignments/22950372"
+    },
+    {
+      "id": "1412828-22988109",
+      "course_id": "1412828",
+      "title": "# 65 Act 2 Making Sound Waves w/ sound notes",
+      "due_at": "2026-12-08T14:30:00Z",
+      "status": "upcoming",
+      "period_id": "Q2-2627",
+      "points_possible": 20.0,
+      "score": null,
+      "grade": null,
+      "submitted_at": null,
+      "graded_at": null,
+      "late": false,
+      "counted": true,
+      "offline": true,
+      "url": "https://sdhc.instructure.com/courses/1412828/assignments/22988109"
+    },
+    {
+      "id": "1412828-22971340",
+      "course_id": "1412828",
+      "title": "# 66 Electromagnetic Spectrum & Light notes",
+      "due_at": "2026-12-10T14:30:00Z",
+      "status": "upcoming",
+      "period_id": "Q2-2627",
+      "points_possible": 20.0,
+      "score": null,
+      "grade": null,
+      "submitted_at": null,
+      "graded_at": null,
+      "late": false,
+      "counted": true,
+      "offline": true,
+      "url": "https://sdhc.instructure.com/courses/1412828/assignments/22971340"
     },
     {
       "id": "1412828-22971385",
@@ -6483,5 +6517,5 @@
   ],
   "sync_url": "https://homework-board-sync.szarman21.workers.dev",
   "token_expires": "2027-03-02",
-  "token_days_left": 89
+  "token_days_left": 88
 }
