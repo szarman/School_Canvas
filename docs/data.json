@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:35:41.059545Z",
+  "generated_at": "2026-12-04T18:54:21.230630Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -55,7 +55,7 @@
     {
       "id": "1413943",
       "name": "Algebra 1 Honors",
-      "score": 81.89,
+      "score": 80.62,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -63,7 +63,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 83.86,
+          "score": 80.76,
           "grade": "B"
         },
         "Q3-2627": {
@@ -75,6 +75,13 @@
           "grade": null
         }
       }
+    },
+    {
+      "id": "1541909",
+      "name": "Orchestra",
+      "score": null,
+      "grade": null,
+      "periods": {}
     },
     {
       "id": "1412828",
@@ -103,7 +110,7 @@
     {
       "id": "1411248",
       "name": "Language Arts",
-      "score": 77.53,
+      "score": 78.51,
       "grade": "C",
       "periods": {
         "Q1-2627": {
@@ -111,7 +118,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 66.92,
+          "score": 69.37,
           "grade": "D"
         },
         "Q3-2627": {
@@ -127,7 +134,7 @@
     {
       "id": "1414702",
       "name": "PE",
-      "score": 93.88,
+      "score": 93.99,
       "grade": "A",
       "periods": {
         "Q1-2627": {
@@ -135,7 +142,7 @@
           "grade": "A"
         },
         "Q2-2627": {
-          "score": 96.75,
+          "score": 95.75,
           "grade": "A"
         }
       }
@@ -143,7 +150,7 @@
     {
       "id": "1414605",
       "name": "World History",
-      "score": 83.08,
+      "score": 82.71,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -151,7 +158,7 @@
           "grade": "C"
         },
         "Q2-2627": {
-          "score": 88.78,
+          "score": 86.58,
           "grade": "B"
         },
         "Q3-2627": {
@@ -6009,13 +6016,13 @@
       "course_id": "1413943",
       "title": "Unit 10 Data Test",
       "due_at": "2026-12-04T04:59:59Z",
-      "status": "missing",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 75.0,
-      "score": null,
-      "grade": null,
+      "score": 45.0,
+      "grade": "45",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-04T13:45:14Z",
       "late": false,
       "counted": true,
       "offline": true,
@@ -6060,7 +6067,7 @@
       "course_id": "1412828",
       "title": "# 51 Egg Drop Info with RUBRIC",
       "due_at": "2026-12-04T15:00:00Z",
-      "status": "upcoming",
+      "status": "missing",
       "period_id": "Q2-2627",
       "points_possible": 100.0,
       "score": null,
@@ -6111,13 +6118,13 @@
       "course_id": "1411248",
       "title": "Call of the Wild Perspective and POV Students Notes",
       "due_at": "2026-12-05T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 20.0,
-      "score": null,
-      "grade": null,
+      "score": 20.0,
+      "grade": "20",
       "submitted_at": "2026-11-30T15:11:04Z",
-      "graded_at": null,
+      "graded_at": "2026-12-04T18:15:40Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6128,30 +6135,47 @@
       "course_id": "1414702",
       "title": "Flag Rugby Quiz - Round 1",
       "due_at": "2026-12-05T04:59:59Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 100.0,
-      "score": null,
-      "grade": null,
-      "submitted_at": null,
-      "graded_at": null,
+      "score": 80.0,
+      "grade": "80",
+      "submitted_at": "2026-12-04T13:30:21Z",
+      "graded_at": "2026-12-04T13:30:23Z",
       "late": false,
       "counted": true,
       "offline": false,
       "url": "https://sdhc.instructure.com/courses/1414702/assignments/21951496"
     },
     {
+      "id": "1414702-21951623",
+      "course_id": "1414702",
+      "title": "2nd Quarter Skills Test - Rugby passing",
+      "due_at": "2026-12-05T04:59:59Z",
+      "status": "graded",
+      "period_id": "Q2-2627",
+      "points_possible": 100.0,
+      "score": 95.0,
+      "grade": "95",
+      "submitted_at": null,
+      "graded_at": "2026-12-04T13:54:12Z",
+      "late": false,
+      "counted": true,
+      "offline": true,
+      "url": "https://sdhc.instructure.com/courses/1414702/assignments/21951623"
+    },
+    {
       "id": "1414605-22988487",
       "course_id": "1414605",
       "title": "Ancient Period 1.6B",
       "due_at": "2026-12-05T04:59:59Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 16.0,
-      "score": null,
-      "grade": null,
+      "score": 11.0,
+      "grade": "11",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-04T17:47:37Z",
       "late": false,
       "counted": true,
       "offline": true,
@@ -6162,13 +6186,13 @@
       "course_id": "1414605",
       "title": "Ancient Period Checkpoint 2",
       "due_at": "2026-12-05T04:59:59Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
-      "points_possible": 24.0,
-      "score": null,
-      "grade": null,
+      "points_possible": 12.0,
+      "score": 8.0,
+      "grade": "8",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-04T17:49:57Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6207,6 +6231,23 @@
       "counted": true,
       "offline": false,
       "url": "https://sdhc.instructure.com/courses/1411248/assignments/22987477"
+    },
+    {
+      "id": "1411248-22994757",
+      "course_id": "1411248",
+      "title": "Address to the Nation | Structure Benchmark Introduction Student Notes",
+      "due_at": "2026-12-07T04:59:59Z",
+      "status": "graded",
+      "period_id": "Q2-2627",
+      "points_possible": 20.0,
+      "score": 20.0,
+      "grade": "20",
+      "submitted_at": "2026-12-04T15:08:34Z",
+      "graded_at": "2026-12-04T18:35:22Z",
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1411248/assignments/22994757"
     },
     {
       "id": "1413943-22950377",
@@ -6277,6 +6318,40 @@
       "url": "https://sdhc.instructure.com/courses/1412828/assignments/22988109"
     },
     {
+      "id": "1413943-22997679",
+      "course_id": "1413943",
+      "title": "Chapter 4 B.E.S.T Pgs 73-76",
+      "due_at": "2026-12-09T13:00:00Z",
+      "status": "upcoming",
+      "period_id": "Q2-2627",
+      "points_possible": 15.0,
+      "score": null,
+      "grade": null,
+      "submitted_at": null,
+      "graded_at": null,
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1413943/assignments/22997679"
+    },
+    {
+      "id": "1413943-22997680",
+      "course_id": "1413943",
+      "title": "Unit 3 Checkpoint",
+      "due_at": "2026-12-09T13:00:00Z",
+      "status": "upcoming",
+      "period_id": "Q2-2627",
+      "points_possible": 19.0,
+      "score": null,
+      "grade": null,
+      "submitted_at": null,
+      "graded_at": null,
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1413943/assignments/22997680"
+    },
+    {
       "id": "1412828-22971340",
       "course_id": "1412828",
       "title": "# 66 Electromagnetic Spectrum & Light notes",
@@ -6311,6 +6386,40 @@
       "url": "https://sdhc.instructure.com/courses/1412828/assignments/22971385"
     },
     {
+      "id": "1413943-22997681",
+      "course_id": "1413943",
+      "title": "Unit 4 Checkpoint",
+      "due_at": "2026-12-11T13:00:00Z",
+      "status": "upcoming",
+      "period_id": "Q2-2627",
+      "points_possible": 11.0,
+      "score": null,
+      "grade": null,
+      "submitted_at": null,
+      "graded_at": null,
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1413943/assignments/22997681"
+    },
+    {
+      "id": "1413943-22997682",
+      "course_id": "1413943",
+      "title": "Unit 5 B.E.S.T Test Prep pages 93-96",
+      "due_at": "2026-12-11T13:00:00Z",
+      "status": "upcoming",
+      "period_id": "Q2-2627",
+      "points_possible": 14.0,
+      "score": null,
+      "grade": null,
+      "submitted_at": null,
+      "graded_at": null,
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1413943/assignments/22997682"
+    },
+    {
       "id": "1414702-21951565",
       "course_id": "1414702",
       "title": "Semester 1 Exam Review Quiz - 7th and 8th Grade",
@@ -6326,6 +6435,40 @@
       "counted": true,
       "offline": false,
       "url": "https://sdhc.instructure.com/courses/1414702/assignments/21951565"
+    },
+    {
+      "id": "1414605-22996419",
+      "course_id": "1414605",
+      "title": "Ancient Period Performance Task",
+      "due_at": "2026-12-12T04:59:59Z",
+      "status": "upcoming",
+      "period_id": "Q2-2627",
+      "points_possible": 45.0,
+      "score": null,
+      "grade": null,
+      "submitted_at": null,
+      "graded_at": null,
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1414605/assignments/22996419"
+    },
+    {
+      "id": "1413943-22997683",
+      "course_id": "1413943",
+      "title": "Unit 5 Checkpoint",
+      "due_at": "2026-12-14T13:00:00Z",
+      "status": "upcoming",
+      "period_id": "Q2-2627",
+      "points_possible": 10.0,
+      "score": null,
+      "grade": null,
+      "submitted_at": null,
+      "graded_at": null,
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1413943/assignments/22997683"
     },
     {
       "id": "1411346-22613372",
