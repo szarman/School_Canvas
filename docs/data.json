@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:40:47.096342Z",
+  "generated_at": "2026-12-05T10:29:04.973431Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -6101,7 +6101,7 @@
       "course_id": "1411965",
       "title": "Week 7 Rehearsal Etiquette",
       "due_at": "2026-12-05T04:59:59Z",
-      "status": "upcoming",
+      "status": "missing",
       "period_id": "Q2-2627",
       "points_possible": 50.0,
       "score": null,
