@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:54:21.230630Z",
+  "generated_at": "2026-12-05T01:40:47.096342Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -6084,7 +6084,7 @@
       "course_id": "1412828",
       "title": "Penda: Energy  Extra credit",
       "due_at": "2026-12-05T00:00:00Z",
-      "status": "upcoming",
+      "status": "missing",
       "period_id": "Q2-2627",
       "points_possible": 25.0,
       "score": null,
@@ -6660,5 +6660,5 @@
   ],
   "sync_url": "https://homework-board-sync.szarman21.workers.dev",
   "token_expires": "2027-03-02",
-  "token_days_left": 88
+  "token_days_left": 87
 }
