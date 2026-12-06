@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:35:48.809006Z",
+  "generated_at": "2026-12-06T10:12:01.395174Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -6203,7 +6203,7 @@
       "course_id": "1411248",
       "title": "Perspective and POV | Call of the Wild",
       "due_at": "2026-12-06T04:59:59Z",
-      "status": "upcoming",
+      "status": "missing",
       "period_id": "Q2-2627",
       "points_possible": 25.0,
       "score": null,
