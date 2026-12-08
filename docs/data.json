@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:19:46.219542Z",
+  "generated_at": "2026-12-08T01:47:43.934173Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -55,7 +55,7 @@
     {
       "id": "1413943",
       "name": "Algebra 1 Honors",
-      "score": 80.62,
+      "score": 81.14,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -63,7 +63,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 80.76,
+          "score": 81.88,
           "grade": "B"
         },
         "Q3-2627": {
@@ -86,7 +86,7 @@
     {
       "id": "1412828",
       "name": "IAPS",
-      "score": 86.57,
+      "score": 86.64,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -94,7 +94,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 88.81,
+          "score": 88.95,
           "grade": "B"
         },
         "Q3-2627": {
@@ -6080,23 +6080,6 @@
       "url": "https://sdhc.instructure.com/courses/1412828/assignments/22786831"
     },
     {
-      "id": "1412828-22878574",
-      "course_id": "1412828",
-      "title": "Penda: Energy  Extra credit",
-      "due_at": "2026-12-05T00:00:00Z",
-      "status": "missing",
-      "period_id": "Q2-2627",
-      "points_possible": 25.0,
-      "score": null,
-      "grade": null,
-      "submitted_at": null,
-      "graded_at": null,
-      "late": false,
-      "counted": true,
-      "offline": true,
-      "url": "https://sdhc.instructure.com/courses/1412828/assignments/22878574"
-    },
-    {
       "id": "1411965-22735252",
       "course_id": "1411965",
       "title": "Week 7 Rehearsal Etiquette",
@@ -6254,13 +6237,13 @@
       "course_id": "1413943",
       "title": "Unit 2 Checkpoint",
       "due_at": "2026-12-07T13:00:00Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 10.0,
-      "score": null,
-      "grade": null,
-      "submitted_at": null,
-      "graded_at": null,
+      "score": 10.0,
+      "grade": "10",
+      "submitted_at": "2026-12-07T12:36:48Z",
+      "graded_at": "2026-12-07T12:36:50Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6271,7 +6254,7 @@
       "course_id": "1412828",
       "title": "# 64 Waves Gizmo",
       "due_at": "2026-12-07T14:30:00Z",
-      "status": "upcoming",
+      "status": "missing",
       "period_id": "Q2-2627",
       "points_possible": 20.0,
       "score": null,
@@ -6288,13 +6271,13 @@
       "course_id": "1413943",
       "title": "Unit 1 Checkpoint",
       "due_at": "2026-12-08T04:59:59Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 12.0,
-      "score": null,
-      "grade": null,
-      "submitted_at": null,
-      "graded_at": null,
+      "score": 11.0,
+      "grade": "11",
+      "submitted_at": "2026-12-07T12:32:30Z",
+      "graded_at": "2026-12-07T12:32:36Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6303,15 +6286,15 @@
     {
       "id": "1412828-22988109",
       "course_id": "1412828",
-      "title": "# 65 Act 2 Making Sound Waves w/ sound notes",
+      "title": "# 65 Sound Wave notes",
       "due_at": "2026-12-08T14:30:00Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
-      "points_possible": 20.0,
-      "score": null,
-      "grade": null,
+      "points_possible": 10.0,
+      "score": 10.0,
+      "grade": "10",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-07T19:25:01Z",
       "late": false,
       "counted": true,
       "offline": true,
@@ -6339,13 +6322,13 @@
       "course_id": "1413943",
       "title": "Unit 3 Checkpoint",
       "due_at": "2026-12-09T13:00:00Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 19.0,
-      "score": null,
-      "grade": null,
-      "submitted_at": null,
-      "graded_at": null,
+      "score": 19.0,
+      "grade": "19",
+      "submitted_at": "2026-12-08T00:32:34Z",
+      "graded_at": "2026-12-08T00:32:37Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6469,6 +6452,23 @@
       "counted": true,
       "offline": false,
       "url": "https://sdhc.instructure.com/courses/1414605/assignments/22996419"
+    },
+    {
+      "id": "1411248-23004761",
+      "course_id": "1411248",
+      "title": "Address to the Nation | Structure Graphic Organizer ",
+      "due_at": "2026-12-14T04:59:59Z",
+      "status": "upcoming",
+      "period_id": "Q2-2627",
+      "points_possible": 20.0,
+      "score": null,
+      "grade": null,
+      "submitted_at": null,
+      "graded_at": null,
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1411248/assignments/23004761"
     },
     {
       "id": "1413943-22997683",
@@ -6677,5 +6677,5 @@
   ],
   "sync_url": "https://homework-board-sync.szarman21.workers.dev",
   "token_expires": "2027-03-02",
-  "token_days_left": 85
+  "token_days_left": 84
 }
