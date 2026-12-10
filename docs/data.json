@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:24:47.399209Z",
+  "generated_at": "2026-12-10T16:43:53.530697Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -55,7 +55,7 @@
     {
       "id": "1413943",
       "name": "Algebra 1 Honors",
-      "score": 81.19,
+      "score": 81.27,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -63,7 +63,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 81.96,
+          "score": 82.11,
           "grade": "B"
         },
         "Q3-2627": {
@@ -6373,7 +6373,7 @@
       "course_id": "1412828",
       "title": "Semester Review 47 questions due 12/10",
       "due_at": "2026-12-10T14:30:00Z",
-      "status": "upcoming",
+      "status": "missing",
       "period_id": "Q2-2627",
       "points_possible": 57.0,
       "score": null,
@@ -6390,13 +6390,13 @@
       "course_id": "1413943",
       "title": "Unit 4 Checkpoint",
       "due_at": "2026-12-11T13:00:00Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 11.0,
-      "score": null,
-      "grade": null,
-      "submitted_at": null,
-      "graded_at": null,
+      "score": 10.0,
+      "grade": "10",
+      "submitted_at": "2026-12-10T03:55:34Z",
+      "graded_at": "2026-12-10T03:55:37Z",
       "late": false,
       "counted": true,
       "offline": false,
