@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:58:54.891900Z",
+  "generated_at": "2026-12-10T01:24:47.399209Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -55,7 +55,7 @@
     {
       "id": "1413943",
       "name": "Algebra 1 Honors",
-      "score": 81.13,
+      "score": 81.19,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -63,7 +63,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 81.85,
+          "score": 81.96,
           "grade": "B"
         },
         "Q3-2627": {
@@ -86,7 +86,7 @@
     {
       "id": "1412828",
       "name": "IAPS",
-      "score": 85.78,
+      "score": 85.92,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -94,7 +94,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 86.87,
+          "score": 87.15,
           "grade": "B"
         },
         "Q3-2627": {
@@ -110,7 +110,7 @@
     {
       "id": "1411248",
       "name": "Language Arts",
-      "score": 78.51,
+      "score": 77.54,
       "grade": "C",
       "periods": {
         "Q1-2627": {
@@ -118,8 +118,8 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 69.37,
-          "grade": "D"
+          "score": 72.6,
+          "grade": "C"
         },
         "Q3-2627": {
           "score": null,
@@ -5540,13 +5540,13 @@
       "course_id": "1411248",
       "title": "Bellwork Q2 #1",
       "due_at": "2026-11-17T04:59:59Z",
-      "status": "missing",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 30.0,
-      "score": null,
-      "grade": null,
+      "score": 0.0,
+      "grade": "0",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-09T19:46:53Z",
       "late": false,
       "counted": true,
       "offline": true,
@@ -5778,13 +5778,13 @@
       "course_id": "1411248",
       "title": "Call of the Wind First Read",
       "due_at": "2026-11-21T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 30.0,
-      "score": 0.0,
-      "grade": "0",
+      "score": 15.0,
+      "grade": "15",
       "submitted_at": "2026-12-08T02:13:45Z",
-      "graded_at": "2026-12-08T02:13:45Z",
+      "graded_at": "2026-12-09T17:20:14Z",
       "late": true,
       "counted": true,
       "offline": false,
@@ -6186,13 +6186,13 @@
       "course_id": "1411248",
       "title": "Perspective and POV | Call of the Wild",
       "due_at": "2026-12-06T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 25.0,
-      "score": null,
-      "grade": null,
+      "score": 14.0,
+      "grade": "14",
       "submitted_at": "2026-12-08T02:17:07Z",
-      "graded_at": null,
+      "graded_at": "2026-12-09T17:54:50Z",
       "late": true,
       "counted": true,
       "offline": false,
@@ -6203,13 +6203,13 @@
       "course_id": "1411248",
       "title": "Address to the Nation First Read",
       "due_at": "2026-12-07T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 28.0,
-      "score": null,
-      "grade": null,
+      "score": 22.0,
+      "grade": "22",
       "submitted_at": "2026-12-03T15:23:10Z",
-      "graded_at": null,
+      "graded_at": "2026-12-09T18:52:59Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6322,13 +6322,13 @@
       "course_id": "1413943",
       "title": "Chapter 4 B.E.S.T Pgs 73-76",
       "due_at": "2026-12-09T13:00:00Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 15.0,
-      "score": null,
-      "grade": null,
-      "submitted_at": null,
-      "graded_at": null,
+      "score": 13.0,
+      "grade": "13",
+      "submitted_at": "2026-12-09T12:56:51Z",
+      "graded_at": "2026-12-09T12:56:54Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6356,13 +6356,13 @@
       "course_id": "1412828",
       "title": "# 66 Electromagnetic Spectrum & Light notes",
       "due_at": "2026-12-10T14:30:00Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 20.0,
-      "score": null,
-      "grade": null,
+      "score": 20.0,
+      "grade": "20",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-09T20:18:06Z",
       "late": false,
       "counted": true,
       "offline": true,
@@ -6437,6 +6437,23 @@
       "url": "https://sdhc.instructure.com/courses/1412828/assignments/23002039"
     },
     {
+      "id": "1411248-23023633",
+      "course_id": "1411248",
+      "title": "Participation 2",
+      "due_at": "2026-12-12T04:59:59Z",
+      "status": "graded",
+      "period_id": "Q2-2627",
+      "points_possible": 100.0,
+      "score": 100.0,
+      "grade": "100",
+      "submitted_at": null,
+      "graded_at": "2026-12-09T19:14:48Z",
+      "late": false,
+      "counted": true,
+      "offline": true,
+      "url": "https://sdhc.instructure.com/courses/1411248/assignments/23023633"
+    },
+    {
       "id": "1414702-21951565",
       "course_id": "1414702",
       "title": "Semester 1 Exam Review Quiz - 7th and 8th Grade",
@@ -6488,6 +6505,23 @@
       "url": "https://sdhc.instructure.com/courses/1411248/assignments/23004761"
     },
     {
+      "id": "1411248-23018212",
+      "course_id": "1411248",
+      "title": "Gift of Magi | First Read",
+      "due_at": "2026-12-14T04:59:59Z",
+      "status": "upcoming",
+      "period_id": "Q2-2627",
+      "points_possible": 30.0,
+      "score": null,
+      "grade": null,
+      "submitted_at": null,
+      "graded_at": null,
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1411248/assignments/23018212"
+    },
+    {
       "id": "1413943-22997683",
       "course_id": "1413943",
       "title": "Unit 5 Checkpoint",
@@ -6537,6 +6571,23 @@
       "counted": false,
       "offline": true,
       "url": "https://sdhc.instructure.com/courses/1413943/assignments/22720210"
+    },
+    {
+      "id": "1541909-23018131",
+      "course_id": "1541909",
+      "title": "Attendance Contract",
+      "due_at": "2026-12-19T04:59:59Z",
+      "status": "upcoming",
+      "period_id": null,
+      "points_possible": 0.0,
+      "score": null,
+      "grade": null,
+      "submitted_at": null,
+      "graded_at": null,
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1541909/assignments/23018131"
     },
     {
       "id": "1412828-22685272",
@@ -6694,5 +6745,5 @@
   ],
   "sync_url": "https://homework-board-sync.szarman21.workers.dev",
   "token_expires": "2027-03-02",
-  "token_days_left": 83
+  "token_days_left": 82
 }
