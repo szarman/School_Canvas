@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:43:53.530697Z",
+  "generated_at": "2026-12-11T08:25:55.023330Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -55,7 +55,7 @@
     {
       "id": "1413943",
       "name": "Algebra 1 Honors",
-      "score": 81.27,
+      "score": 81.35,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -63,7 +63,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 82.11,
+          "score": 82.26,
           "grade": "B"
         },
         "Q3-2627": {
@@ -174,7 +174,7 @@
     {
       "id": "1411346",
       "name": "Spanish 1",
-      "score": 78.01,
+      "score": 77.5,
       "grade": "C",
       "periods": {
         "Q1-2627": {
@@ -182,7 +182,7 @@
           "grade": "C"
         },
         "Q2-2627": {
-          "score": 77.62,
+          "score": 76.59,
           "grade": "C"
         },
         "Q3-2627": {
@@ -6386,6 +6386,23 @@
       "url": "https://sdhc.instructure.com/courses/1412828/assignments/22971385"
     },
     {
+      "id": "1411346-23030464",
+      "course_id": "1411346",
+      "title": "Diciembre Bellwork",
+      "due_at": "2026-12-11T04:59:59Z",
+      "status": "graded",
+      "period_id": "Q2-2627",
+      "points_possible": 9.0,
+      "score": 0.0,
+      "grade": "0",
+      "submitted_at": null,
+      "graded_at": "2026-12-11T05:11:34Z",
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1411346/assignments/23030464"
+    },
+    {
       "id": "1413943-22997681",
       "course_id": "1413943",
       "title": "Unit 4 Checkpoint",
@@ -6393,10 +6410,10 @@
       "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 11.0,
-      "score": 10.0,
-      "grade": "10",
+      "score": 11.0,
+      "grade": "11",
       "submitted_at": "2026-12-10T03:55:34Z",
-      "graded_at": "2026-12-10T03:55:37Z",
+      "graded_at": "2026-12-10T17:59:42Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6577,12 +6594,12 @@
       "course_id": "1541909",
       "title": "Attendance Contract",
       "due_at": "2026-12-19T04:59:59Z",
-      "status": "upcoming",
+      "status": "awaiting_grading",
       "period_id": null,
       "points_possible": 0.0,
       "score": null,
       "grade": null,
-      "submitted_at": null,
+      "submitted_at": "2026-12-11T02:32:31Z",
       "graded_at": null,
       "late": false,
       "counted": true,
@@ -6745,5 +6762,5 @@
   ],
   "sync_url": "https://homework-board-sync.szarman21.workers.dev",
   "token_expires": "2027-03-02",
-  "token_days_left": 82
+  "token_days_left": 81
 }
