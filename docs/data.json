@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:25:55.023330Z",
+  "generated_at": "2026-12-12T02:21:54.912048Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -55,7 +55,7 @@
     {
       "id": "1413943",
       "name": "Algebra 1 Honors",
-      "score": 81.35,
+      "score": 80.52,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -63,7 +63,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 82.26,
+          "score": 80.54,
           "grade": "B"
         },
         "Q3-2627": {
@@ -86,7 +86,7 @@
     {
       "id": "1412828",
       "name": "IAPS",
-      "score": 85.92,
+      "score": 85.71,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -94,7 +94,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 87.15,
+          "score": 86.68,
           "grade": "B"
         },
         "Q3-2627": {
@@ -134,7 +134,7 @@
     {
       "id": "1414702",
       "name": "PE",
-      "score": 93.99,
+      "score": 94.23,
       "grade": "A",
       "periods": {
         "Q1-2627": {
@@ -142,7 +142,7 @@
           "grade": "A"
         },
         "Q2-2627": {
-          "score": 95.75,
+          "score": 95.46,
           "grade": "A"
         }
       }
@@ -150,7 +150,7 @@
     {
       "id": "1414605",
       "name": "World History",
-      "score": 82.71,
+      "score": 83.12,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -158,7 +158,7 @@
           "grade": "C"
         },
         "Q2-2627": {
-          "score": 86.58,
+          "score": 87.42,
           "grade": "B"
         },
         "Q3-2627": {
@@ -6155,10 +6155,10 @@
       "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 16.0,
-      "score": 11.0,
-      "grade": "11",
+      "score": 16.0,
+      "grade": "16",
       "submitted_at": null,
-      "graded_at": "2026-12-04T17:47:37Z",
+      "graded_at": "2026-12-11T18:32:44Z",
       "late": false,
       "counted": true,
       "offline": true,
@@ -6254,13 +6254,13 @@
       "course_id": "1412828",
       "title": "# 64 Waves Gizmo",
       "due_at": "2026-12-07T14:30:00Z",
-      "status": "missing",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 20.0,
-      "score": null,
-      "grade": null,
+      "score": 13.0,
+      "grade": "13",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-11T14:13:35Z",
       "late": false,
       "counted": true,
       "offline": true,
@@ -6386,23 +6386,6 @@
       "url": "https://sdhc.instructure.com/courses/1412828/assignments/22971385"
     },
     {
-      "id": "1411346-23030464",
-      "course_id": "1411346",
-      "title": "Diciembre Bellwork",
-      "due_at": "2026-12-11T04:59:59Z",
-      "status": "graded",
-      "period_id": "Q2-2627",
-      "points_possible": 9.0,
-      "score": 0.0,
-      "grade": "0",
-      "submitted_at": null,
-      "graded_at": "2026-12-11T05:11:34Z",
-      "late": false,
-      "counted": true,
-      "offline": false,
-      "url": "https://sdhc.instructure.com/courses/1411346/assignments/23030464"
-    },
-    {
       "id": "1413943-22997681",
       "course_id": "1413943",
       "title": "Unit 4 Checkpoint",
@@ -6424,17 +6407,34 @@
       "course_id": "1413943",
       "title": "Unit 5 B.E.S.T Test Prep pages 93-96",
       "due_at": "2026-12-11T13:00:00Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 14.0,
+      "score": 0.0,
+      "grade": "0",
+      "submitted_at": null,
+      "graded_at": "2026-12-11T15:54:40Z",
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1413943/assignments/22997682"
+    },
+    {
+      "id": "1411346-23033711",
+      "course_id": "1411346",
+      "title": "Workbook  pp. 6 - 41",
+      "due_at": "2026-12-11T21:30:00Z",
+      "status": "missing",
+      "period_id": "Q2-2627",
+      "points_possible": 100.0,
       "score": null,
       "grade": null,
       "submitted_at": null,
       "graded_at": null,
       "late": false,
       "counted": true,
-      "offline": false,
-      "url": "https://sdhc.instructure.com/courses/1413943/assignments/22997682"
+      "offline": true,
+      "url": "https://sdhc.instructure.com/courses/1411346/assignments/23033711"
     },
     {
       "id": "1412828-23002039",
@@ -6475,13 +6475,13 @@
       "course_id": "1414702",
       "title": "Semester 1 Exam Review Quiz - 7th and 8th Grade",
       "due_at": "2026-12-12T04:59:59Z",
-      "status": "upcoming",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 100.0,
-      "score": null,
-      "grade": null,
-      "submitted_at": null,
-      "graded_at": null,
+      "score": 87.5,
+      "grade": "87.5",
+      "submitted_at": "2026-12-11T13:18:36Z",
+      "graded_at": "2026-12-11T13:18:45Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6503,6 +6503,23 @@
       "counted": true,
       "offline": false,
       "url": "https://sdhc.instructure.com/courses/1414605/assignments/22996419"
+    },
+    {
+      "id": "1411346-23030464",
+      "course_id": "1411346",
+      "title": "Diciembre Bellwork",
+      "due_at": "2026-12-12T04:59:59Z",
+      "status": "awaiting_grading",
+      "period_id": "Q2-2627",
+      "points_possible": 9.0,
+      "score": 0.0,
+      "grade": "0",
+      "submitted_at": "2026-12-11T16:59:29Z",
+      "graded_at": "2026-12-11T05:11:34Z",
+      "late": false,
+      "counted": true,
+      "offline": false,
+      "url": "https://sdhc.instructure.com/courses/1411346/assignments/23030464"
     },
     {
       "id": "1411248-23004761",
@@ -6594,13 +6611,13 @@
       "course_id": "1541909",
       "title": "Attendance Contract",
       "due_at": "2026-12-19T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": null,
       "points_possible": 0.0,
-      "score": null,
-      "grade": null,
+      "score": 0.0,
+      "grade": "complete",
       "submitted_at": "2026-12-11T02:32:31Z",
-      "graded_at": null,
+      "graded_at": "2026-12-11T09:41:20Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6762,5 +6779,5 @@
   ],
   "sync_url": "https://homework-board-sync.szarman21.workers.dev",
   "token_expires": "2027-03-02",
-  "token_days_left": 81
+  "token_days_left": 80
 }
