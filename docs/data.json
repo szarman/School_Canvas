@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:21:54.912048Z",
+  "generated_at": "2026-12-12T17:57:47.475468Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -6441,7 +6441,7 @@
       "course_id": "1412828",
       "title": "Review Game",
       "due_at": "2026-12-12T04:59:59Z",
-      "status": "upcoming",
+      "status": "missing",
       "period_id": "Q2-2627",
       "points_possible": 10.0,
       "score": null,
@@ -6492,7 +6492,7 @@
       "course_id": "1414605",
       "title": "Ancient Period Performance Task",
       "due_at": "2026-12-12T04:59:59Z",
-      "status": "upcoming",
+      "status": "missing",
       "period_id": "Q2-2627",
       "points_possible": 45.0,
       "score": null,
