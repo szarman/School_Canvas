@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:46:45.809161Z",
+  "generated_at": "2026-12-15T11:19:16.876764Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -86,7 +86,7 @@
     {
       "id": "1412828",
       "name": "IAPS",
-      "score": 85.71,
+      "score": 85.42,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -94,7 +94,7 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 86.68,
+          "score": 86.05,
           "grade": "B"
         },
         "Q3-2627": {
@@ -110,7 +110,7 @@
     {
       "id": "1411248",
       "name": "Language Arts",
-      "score": 77.54,
+      "score": 74.66,
       "grade": "C",
       "periods": {
         "Q1-2627": {
@@ -118,8 +118,8 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 72.6,
-          "grade": "C"
+          "score": 68.17,
+          "grade": "D"
         },
         "Q3-2627": {
           "score": null,
@@ -150,7 +150,7 @@
     {
       "id": "1414605",
       "name": "World History",
-      "score": 83.12,
+      "score": 84.42,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -158,7 +158,7 @@
           "grade": "C"
         },
         "Q2-2627": {
-          "score": 87.42,
+          "score": 88.44,
           "grade": "B"
         },
         "Q3-2627": {
@@ -6373,13 +6373,13 @@
       "course_id": "1412828",
       "title": "Semester Review 47 questions due 12/10",
       "due_at": "2026-12-10T14:30:00Z",
-      "status": "missing",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 57.0,
-      "score": null,
-      "grade": null,
+      "score": 43.0,
+      "grade": "43",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-14T15:20:45Z",
       "late": false,
       "counted": true,
       "offline": true,
@@ -6437,23 +6437,6 @@
       "url": "https://sdhc.instructure.com/courses/1411346/assignments/23033711"
     },
     {
-      "id": "1412828-23002039",
-      "course_id": "1412828",
-      "title": "Review Game",
-      "due_at": "2026-12-12T04:59:59Z",
-      "status": "missing",
-      "period_id": "Q2-2627",
-      "points_possible": 10.0,
-      "score": null,
-      "grade": null,
-      "submitted_at": null,
-      "graded_at": null,
-      "late": false,
-      "counted": true,
-      "offline": true,
-      "url": "https://sdhc.instructure.com/courses/1412828/assignments/23002039"
-    },
-    {
       "id": "1411248-23023633",
       "course_id": "1411248",
       "title": "Participation 2",
@@ -6492,13 +6475,13 @@
       "course_id": "1414605",
       "title": "Ancient Period Performance Task",
       "due_at": "2026-12-12T04:59:59Z",
-      "status": "missing",
+      "status": "graded",
       "period_id": "Q2-2627",
-      "points_possible": 45.0,
-      "score": null,
-      "grade": null,
+      "points_possible": 40.0,
+      "score": 35.0,
+      "grade": "35",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-14T23:18:09Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6526,13 +6509,13 @@
       "course_id": "1411248",
       "title": "Address to the Nation | Structure Graphic Organizer ",
       "due_at": "2026-12-14T04:59:59Z",
-      "status": "missing",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 20.0,
-      "score": null,
-      "grade": null,
+      "score": 0.0,
+      "grade": "0",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-14T15:00:30Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6543,13 +6526,13 @@
       "course_id": "1411248",
       "title": "Gift of Magi | First Read",
       "due_at": "2026-12-14T04:59:59Z",
-      "status": "missing",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 30.0,
-      "score": null,
-      "grade": null,
+      "score": 0.0,
+      "grade": "0",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-14T15:00:24Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6779,5 +6762,5 @@
   ],
   "sync_url": "https://homework-board-sync.szarman21.workers.dev",
   "token_expires": "2027-03-02",
-  "token_days_left": 78
+  "token_days_left": 77
 }
