@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:50:54.574262Z",
+  "generated_at": "2026-12-16T17:00:00.376540Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -174,7 +174,7 @@
     {
       "id": "1411346",
       "name": "Spanish 1",
-      "score": 73.27,
+      "score": 73.95,
       "grade": "C",
       "periods": {
         "Q1-2627": {
@@ -182,8 +182,8 @@
           "grade": "C"
         },
         "Q2-2627": {
-          "score": 68.51,
-          "grade": "D"
+          "score": 70.01,
+          "grade": "C"
         },
         "Q3-2627": {
           "score": null,
@@ -5625,13 +5625,13 @@
       "course_id": "1411346",
       "title": "La ropa - Pictionary",
       "due_at": "2026-11-18T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 18.0,
-      "score": null,
-      "grade": null,
+      "score": 18.0,
+      "grade": "18",
       "submitted_at": "2026-11-17T23:57:17Z",
-      "graded_at": null,
+      "graded_at": "2026-12-16T16:59:36Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -5676,13 +5676,13 @@
       "course_id": "1411346",
       "title": "Los adjetivos - dibuja/describe",
       "due_at": "2026-11-19T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 20.0,
-      "score": null,
-      "grade": null,
+      "score": 20.0,
+      "grade": "20",
       "submitted_at": "2026-11-18T16:58:59Z",
-      "graded_at": null,
+      "graded_at": "2026-12-16T16:59:14Z",
       "late": false,
       "counted": true,
       "offline": false,
