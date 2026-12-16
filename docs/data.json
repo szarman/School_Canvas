@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:00:00.376540Z",
+  "generated_at": "2026-12-16T23:23:10.085234Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -174,7 +174,7 @@
     {
       "id": "1411346",
       "name": "Spanish 1",
-      "score": 73.95,
+      "score": 78.93,
       "grade": "C",
       "periods": {
         "Q1-2627": {
@@ -182,7 +182,7 @@
           "grade": "C"
         },
         "Q2-2627": {
-          "score": 70.01,
+          "score": 79.42,
           "grade": "C"
         },
         "Q3-2627": {
@@ -5557,13 +5557,13 @@
       "course_id": "1411346",
       "title": "Reading: Un día con mi familia.",
       "due_at": "2026-11-17T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 10.0,
-      "score": 0.0,
-      "grade": "0",
+      "score": 9.95,
+      "grade": "9.95",
       "submitted_at": "2026-11-17T23:57:38Z",
-      "graded_at": "2026-11-17T05:12:55Z",
+      "graded_at": "2026-12-16T17:00:47Z",
       "late": true,
       "counted": true,
       "offline": false,
@@ -6563,10 +6563,10 @@
       "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 160.0,
-      "score": 80.0,
-      "grade": "80",
+      "score": 145.0,
+      "grade": "145",
       "submitted_at": null,
-      "graded_at": "2026-12-15T21:54:16Z",
+      "graded_at": "2026-12-16T17:16:05Z",
       "late": false,
       "counted": true,
       "offline": true,
