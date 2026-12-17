@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:23:10.085234Z",
+  "generated_at": "2026-12-17T05:35:57.173231Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -6509,14 +6509,14 @@
       "course_id": "1411248",
       "title": "Address to the Nation | Structure Graphic Organizer ",
       "due_at": "2026-12-14T04:59:59Z",
-      "status": "graded",
+      "status": "awaiting_grading",
       "period_id": "Q2-2627",
       "points_possible": 20.0,
       "score": 0.0,
       "grade": "0",
-      "submitted_at": null,
-      "graded_at": "2026-12-14T15:00:30Z",
-      "late": false,
+      "submitted_at": "2026-12-17T04:03:22Z",
+      "graded_at": "2026-12-17T04:03:22Z",
+      "late": true,
       "counted": true,
       "offline": false,
       "url": "https://sdhc.instructure.com/courses/1411248/assignments/23004761"
@@ -6526,14 +6526,14 @@
       "course_id": "1411248",
       "title": "Gift of Magi | First Read",
       "due_at": "2026-12-14T04:59:59Z",
-      "status": "graded",
+      "status": "awaiting_grading",
       "period_id": "Q2-2627",
       "points_possible": 30.0,
       "score": 0.0,
       "grade": "0",
-      "submitted_at": null,
-      "graded_at": "2026-12-14T15:00:24Z",
-      "late": false,
+      "submitted_at": "2026-12-17T03:56:35Z",
+      "graded_at": "2026-12-17T03:56:35Z",
+      "late": true,
       "counted": true,
       "offline": false,
       "url": "https://sdhc.instructure.com/courses/1411248/assignments/23018212"
@@ -6762,5 +6762,5 @@
   ],
   "sync_url": "https://homework-board-sync.szarman21.workers.dev",
   "token_expires": "2027-03-02",
-  "token_days_left": 76
+  "token_days_left": 75
 }
