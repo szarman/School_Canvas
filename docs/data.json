@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:48:44.532069Z",
+  "generated_at": "2026-12-17T18:17:45.056088Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -31,7 +31,7 @@
     {
       "id": "1411965",
       "name": "Orchestra",
-      "score": 93.33,
+      "score": 94.52,
       "grade": "A",
       "periods": {
         "Q1-2627": {
@@ -39,7 +39,7 @@
           "grade": "A"
         },
         "Q2-2627": {
-          "score": 91.3,
+          "score": 96.23,
           "grade": "A"
         },
         "Q3-2627": {
@@ -110,7 +110,7 @@
     {
       "id": "1411248",
       "name": "Language Arts",
-      "score": 74.66,
+      "score": 77.78,
       "grade": "C",
       "periods": {
         "Q1-2627": {
@@ -118,8 +118,8 @@
           "grade": "B"
         },
         "Q2-2627": {
-          "score": 68.17,
-          "grade": "D"
+          "score": 73.16,
+          "grade": "C"
         },
         "Q3-2627": {
           "score": null,
@@ -150,7 +150,7 @@
     {
       "id": "1414605",
       "name": "World History",
-      "score": 84.42,
+      "score": 85.16,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -158,8 +158,8 @@
           "grade": "C"
         },
         "Q2-2627": {
-          "score": 88.44,
-          "grade": "B"
+          "score": 90.14,
+          "grade": "A"
         },
         "Q3-2627": {
           "score": null,
@@ -174,16 +174,16 @@
     {
       "id": "1411346",
       "name": "Spanish 1",
-      "score": 78.93,
-      "grade": "C",
+      "score": 81.1,
+      "grade": "B",
       "periods": {
         "Q1-2627": {
           "score": 78.38,
           "grade": "C"
         },
         "Q2-2627": {
-          "score": 79.42,
-          "grade": "C"
+          "score": 83.52,
+          "grade": "B"
         },
         "Q3-2627": {
           "score": null,
@@ -4727,10 +4727,10 @@
       "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 20.0,
-      "score": 0.0,
-      "grade": "0",
+      "score": 19.6,
+      "grade": "19.6",
       "submitted_at": "2026-11-03T21:57:42Z",
-      "graded_at": "2026-11-12T22:13:04Z",
+      "graded_at": "2026-12-17T17:22:24Z",
       "late": true,
       "counted": true,
       "offline": false,
@@ -5846,13 +5846,13 @@
       "course_id": "1411346",
       "title": "Noviembre Bellwork",
       "due_at": "2026-12-01T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 15.0,
-      "score": 0.0,
-      "grade": "0",
+      "score": 5.0,
+      "grade": "5",
       "submitted_at": "2026-12-08T02:23:25Z",
-      "graded_at": "2026-12-01T05:11:07Z",
+      "graded_at": "2026-12-17T16:36:04Z",
       "late": true,
       "counted": true,
       "offline": false,
@@ -5880,13 +5880,13 @@
       "course_id": "1411965",
       "title": "Winter Concert",
       "due_at": "2026-12-02T04:59:59Z",
-      "status": "missing",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 300.0,
-      "score": null,
-      "grade": null,
+      "score": 300.0,
+      "grade": "300",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-17T13:55:16Z",
       "late": false,
       "counted": true,
       "offline": true,
@@ -6460,11 +6460,11 @@
       "due_at": "2026-12-12T04:59:59Z",
       "status": "graded",
       "period_id": "Q2-2627",
-      "points_possible": 40.0,
+      "points_possible": 35.0,
       "score": 35.0,
       "grade": "35",
       "submitted_at": null,
-      "graded_at": "2026-12-14T23:18:09Z",
+      "graded_at": "2026-12-17T15:06:39Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6475,13 +6475,13 @@
       "course_id": "1411346",
       "title": "Diciembre Bellwork",
       "due_at": "2026-12-12T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 9.0,
-      "score": 0.0,
-      "grade": "0",
+      "score": 8.0,
+      "grade": "8",
       "submitted_at": "2026-12-11T16:59:29Z",
-      "graded_at": "2026-12-11T05:11:34Z",
+      "graded_at": "2026-12-17T16:17:09Z",
       "late": false,
       "counted": true,
       "offline": false,
@@ -6509,13 +6509,13 @@
       "course_id": "1411248",
       "title": "Address to the Nation | Structure Graphic Organizer ",
       "due_at": "2026-12-14T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 20.0,
-      "score": 0.0,
-      "grade": "0",
+      "score": 15.0,
+      "grade": "15",
       "submitted_at": "2026-12-17T04:03:22Z",
-      "graded_at": "2026-12-17T04:03:22Z",
+      "graded_at": "2026-12-17T17:12:36Z",
       "late": true,
       "counted": true,
       "offline": false,
@@ -6526,13 +6526,13 @@
       "course_id": "1411248",
       "title": "Gift of Magi | First Read",
       "due_at": "2026-12-14T04:59:59Z",
-      "status": "awaiting_grading",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 30.0,
-      "score": 0.0,
-      "grade": "0",
+      "score": 25.0,
+      "grade": "25",
       "submitted_at": "2026-12-17T03:56:35Z",
-      "graded_at": "2026-12-17T03:56:35Z",
+      "graded_at": "2026-12-17T17:12:57Z",
       "late": true,
       "counted": true,
       "offline": false,
@@ -6622,6 +6622,23 @@
       "counted": false,
       "offline": true,
       "url": "https://sdhc.instructure.com/courses/1412828/assignments/22685272"
+    },
+    {
+      "id": "1412828-23050132",
+      "course_id": "1412828",
+      "title": "Exam Grade with curve to View only ",
+      "due_at": "2026-12-19T04:59:59Z",
+      "status": "graded",
+      "period_id": "Q2-2627",
+      "points_possible": 100.0,
+      "score": 89.0,
+      "grade": "B",
+      "submitted_at": null,
+      "graded_at": "2026-12-17T15:52:03Z",
+      "late": false,
+      "counted": false,
+      "offline": true,
+      "url": "https://sdhc.instructure.com/courses/1412828/assignments/23050132"
     },
     {
       "id": "1414702-21951630",
