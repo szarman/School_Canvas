@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:54:05.884095Z",
+  "generated_at": "2026-12-18T19:39:25.650849Z",
   "periods": [
     {
       "id": "Q1-2627",
@@ -174,7 +174,7 @@
     {
       "id": "1411346",
       "name": "Spanish 1",
-      "score": 81.1,
+      "score": 80.03,
       "grade": "B",
       "periods": {
         "Q1-2627": {
@@ -182,7 +182,7 @@
           "grade": "C"
         },
         "Q2-2627": {
-          "score": 83.52,
+          "score": 81.34,
           "grade": "B"
         },
         "Q3-2627": {
@@ -6492,13 +6492,13 @@
       "course_id": "1411346",
       "title": "Workbook  pp. 6 - 41",
       "due_at": "2026-12-12T04:59:59Z",
-      "status": "missing",
+      "status": "graded",
       "period_id": "Q2-2627",
       "points_possible": 100.0,
-      "score": null,
-      "grade": null,
+      "score": 64.0,
+      "grade": "64",
       "submitted_at": null,
-      "graded_at": null,
+      "graded_at": "2026-12-18T17:49:22Z",
       "late": false,
       "counted": true,
       "offline": true,
